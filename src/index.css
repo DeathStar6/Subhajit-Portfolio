@@ -1,0 +1,41 @@
+
+@font-face {
+  font-family: Hela;
+  src: url(../src/assets/font/HelveticaNowDisplay-Regular.ttf);
+}
+
+@import "tailwindcss";
+
+@theme{
+  --font-hela: Hela, "sans-serif" ;
+}
+
+@layer base{
+
+  html,body{
+    font-family: var(--font-hela);
+    font-weight: 500;
+
+    color: black;
+    background-color: white;
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  @keyframes ring {
+    0% {
+      transform: rotate(0deg);
+    }
+    50% {
+      transform: rotate(45deg);
+    }
+    100% {
+      transform: rotate(45deg);
+    }
+  }
+
+  .animate-ring {
+    animation: ring 8s ease-in-out infinite;
+  }
+}
